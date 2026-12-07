@@ -1,0 +1,19 @@
+# 의존성·빌드 산출물
+node_modules/
+dist/
+*.tsbuildinfo
+
+# 참고 원본 — 개인정보·가격 원본 포함, 저장소에 올리지 않음 (PRD)
+ref1/
+ref2/
+ref3/
+docs/
+
+# 기타
+.DS_Store
+Thumbs.db
+*.log
+
+# 백엔드 데이터(입찰·프로필·AI 기록) — 내부자료
+server/data/
+server/test/.tmp/
